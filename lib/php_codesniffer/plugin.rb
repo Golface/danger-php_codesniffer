@@ -1,7 +1,7 @@
 require "json"
 
 module Danger
-  # Checks PHP files code standard using [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer).
+  # Checks PHP files code standard using [PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer).
   #
   # @example Execute PHP_CodeSniffer with changed files only and ignored directory
   #

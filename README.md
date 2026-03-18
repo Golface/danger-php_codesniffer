@@ -2,7 +2,7 @@
 
 # danger-php_codesniffer
 
-[Danger](https://github.com/danger/danger) plugin for [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer).
+[Danger](https://github.com/danger/danger) plugin for [PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer).
 
 ## Installation
 
